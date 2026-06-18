@@ -1,0 +1,90 @@
+:root {
+  --cor-principal:      #fdd210;
+  --cor-amarelo-claro:  hsl(44, 100%, 74%);
+  --cor-amarelo-medio:  #f10000;
+  --cor-botao:          hwb(44 6% 0%);
+  --cor-hover:          hsl(44, 100%, 66%);
+}
+ 
+.bg-azul-escuro {
+  background-color: var(--cor-principal);
+}
+
+.text-azul-escuro {
+  color: var(--cor-principal);
+}
+
+.text-laranja {
+  color: var(--cor-amarelo-medio);
+}
+ 
+.btn-laranja {
+  background-color: var(--cor-botao);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+ 
+.btn-laranja:hover {
+  background-color: var(--cor-hover);
+  color: #fff;
+}
+ 
+.hero-section {
+  background-color: var(--cor-principal);
+  padding: 80px 20px;
+}
+ 
+body {
+  background-color: var(--cor-amarelo-claro);
+}
+ 
+.card-servico {
+  border: none;
+  border-radius: 12px;
+  background-color: #5fa4e4;
+  transition: transform 0.2s;
+}
+ 
+.card-servico:hover {
+  transform: translateY(-6px);
+}
+ 
+.icone-servico {
+  font-size: 3rem;
+}
+ 
+.preco-card {
+  color: var(--cor-botao);
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+ 
+#servicos.bg-light,
+.bg-light {
+  background-color: #5fa4e4;
+}
+ 
+#orcamento {
+  background-color: #5fa4e4;
+}
+ 
+#valorEstimado {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--cor-principal);
+  background-color: #5fa4e4;
+  border-color: var(--cor-amarelo-medio);
+}
+
+footer a {
+  text-decoration: none;
+}
+ 
+footer a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixFone - Assistência Técnica</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-azul-escuro">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold fs-1" href="#">
+        FixFone
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#servicos">Serviços</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#orcamento">Orçamento</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#rodape">Contato</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <section class="hero-section text-center text-white py-5">
+    <div class="container">
+      <img src="img/logo.png" alt="Técnico FixFone" class="foto-hero mb-4">
+      <h1 class="display-4 fw-bold">O conserto que você merece!</h1>
+      <p class="lead mt-3">
+        Reparos rápidos e com preço justo. <br>
+      </p>
+      <a href="#orcamento" class="btn btn-laranja btn-lg mt-3">
+        Faça o seu orçamento
+      </a>
+    </div>
+  </section>
+  <section id="servicos" class="py-5 bg-light">
+    <div class="container">
+
+      <h2 class="text-center mb-4 text-azul-escuro fw-bold">Nossos Serviços</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Card 1: Troca de Tela -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm card-servico">
+            <!-- Foto de tela quebrada -->
+            <img src="img/tela.png" alt="Troca de Tela" class="card-img-top foto-card">
+            <div class="card-body text-center">
+              <div class="icone-servico"></div>
+              <h5 class="card-title fw-bold mt-3">Troca de Tela</h5>
+              <p class="card-text text-muted">
+                Tela quebrada ou com manchas? Trocamos pela original com garantia de 90 dias.
+              </p>
+              <p class="preco-card">A partir de R$ 300,00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm card-servico">
+            <img src="img/bateria.png" alt="Troca de Bateria" class="card-img-top foto-card">
+            <div class="card-body text-center">
+              <div class="icone-servico"></div>
+              <h5 class="card-title fw-bold mt-3">Troca de Bateria</h5>
+              <p class="card-text text-muted">
+                Bateria viciada ou que não segura carga? Resolvemos rapidinho para você!
+              </p>
+              <p class="preco-card">A partir de R$ 150,00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm card-servico">
+            <img src="img/banho.png" alt="Banho Químico" class="card-img-top foto-card">
+            <div class="card-body text-center">
+              <div class="icone-servico"></div>
+              <h5 class="card-title fw-bold mt-3">Banho Químico</h5>
+              <p class="card-text text-muted">
+                Caiu na água? Nosso banho químico limpa e recupera a placa do seu celular.
+              </p>
+              <p class="preco-card">A partir de R$ 100,00</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="orcamento" class="py-5">
+    <div class="container">
+
+      <h2 class="text-center mb-2 text-azul-escuro fw-bold">Simulador de Orçamento </h2>
+      <p class="text-center text-muted mb-4">Selecione o serviço e veja o valor estimado na hora!</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+
+          <div class="card shadow p-4">
+
+            <div class="mb-3">
+              <label for="inputNome" class="form-label fw-bold">Nome</label>
+              <input type="text" class="form-control" id="inputNome" placeholder="Digite seu nome">
+            </div>
+
+            <div class="mb-3">
+              <label for="inputEmail" class="form-label fw-bold">E-mail</label>
+              <input type="email" class="form-control" id="inputEmail" placeholder="Digite seu e-mail">
+            </div>
+
+            <div class="mb-3">
+              <label for="selectServico" class="form-label fw-bold">Serviço desejado</label>
+              <select class="form-select" id="selectServico">
+                <option value="">Selecione o serviço...</option>
+                <option value="tela">Troca de Tela</option>
+                <option value="bateria">Troca de Bateria</option>
+                <option value="limpeza">Limpeza/Banho Químico</option>
+              </select>
+            </div>
+
+            <div class="alert alert-info text-center" id="valorEstimado">
+              Valor Estimado: R$ 0,00
+            </div>
+
+            <button class="btn btn-laranja w-100 fw-bold" id="btnEnviar">
+              Enviar Pedido
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="rodape" class="bg-azul-escuro text-white py-4 text-center">
+    <div class="container">
+      <p class="mb-1"><strong>FixFone</strong> — Assistência Técnica de Smartphones</p>
+      <p class="mb-1">📍 Rua do Celular, 123 — Centro | 📞 (19) 00000-0000</p>
+      <p class="mb-2">
+        <a href="#" class="text-laranja me-3">Instagram</a>
+        <a href="#" class="text-laranja me-3">Facebook</a>
+        <a href="#" class="text-laranja">WhatsApp</a>
+      </p>
+      <small class="text-muted">© 2025 FixFone. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+
+</body>
+
+</html>
